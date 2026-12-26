@@ -1,0 +1,10 @@
+﻿Net Guard v1.0
+
+Built by Omotoso Omotayo Olawande — github.com/ola1de
+For Coffee (BTC): bc1qylg5s8eta989ltn6ggyvrqfk0ptjztv3h5q3ty
+Tip (ETH/BNB): 0x158Fe4B4e1d0F456586fcFE4D2F1a7e64aF50185
+
+Net Guard is a single PowerShell script (Net-Guard.ps1) installed by a
+single NSIS installer. It uses only Windows built-in tools: PowerShell,
+Task Scheduler, netsh and Windows Defender Firewall. No third-party
+code is bundled.
